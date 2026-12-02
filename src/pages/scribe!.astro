@@ -12,6 +12,7 @@ const primaryActions = [
 		label: "Ask Scribe",
 		href: "/scribe/?surface=readerpub_website&page_id=scribe_page_primary&return_to=%2Fscribe%21%2F",
 		variant: "secondary" as const,
+		external: true,
 		class: "button--scribe-demo",
 		externalIconSrc: "/images/scribe-action-dark.svg",
 		externalIconAlt: "",
@@ -66,7 +67,7 @@ const ctaActions = [
 				height="42"
 				style="display: block; width: auto !important; height: 42px !important; max-width: none !important; flex: 0 0 auto;"
 			/>
-			<a id="ask-scribe-hero" class="button button--secondary button--scribe-demo" href="/scribe/?surface=readerpub_website&amp;page_id=scribe_page_hero&amp;return_to=%2Fscribe%21%2F&amp;return_focus=ask-scribe-hero">Ask Scribe</a>
+			<a id="ask-scribe-hero" class="button button--secondary button--scribe-demo" href="/scribe/?surface=readerpub_website&amp;page_id=scribe_page_hero&amp;return_to=%2Fscribe%21%2F&amp;return_focus=ask-scribe-hero" target="_blank" rel="noopener noreferrer">Ask Scribe</a>
 			<a class="button" href="/platform/">Explore ReaderPub</a>
 		</div>
 	</HeroSection>
