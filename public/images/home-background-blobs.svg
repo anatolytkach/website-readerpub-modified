@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2600 820" preserveAspectRatio="none">
+  <defs>
+    <!-- The rings dissolve into white from the middle of the section down. -->
+    <linearGradient id="fade-to-white" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".48" stop-color="#fff"/>
+      <stop offset=".66" stop-color="#fff" stop-opacity=".34"/>
+      <stop offset=".8" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="2600" height="820">
+      <rect width="2600" height="820" fill="url(#fade-to-white)"/>
+    </mask>
+
+    <!-- One shared turbulence field makes concentric circles irregular and
+         wavy; the large blur keeps the whole treatment atmospheric. -->
+    <filter id="soft-waves" x="-28%" y="-38%" width="156%" height="176%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".006 .018" numOctaves="2" seed="18" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="27" xChannelSelector="R" yChannelSelector="G" result="wavy"/>
+      <feGaussianBlur in="wavy" stdDeviation="34"/>
+    </filter>
+    <filter id="soft-divider" x="-20%" y="-28%" width="140%" height="156%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".006 .018" numOctaves="2" seed="18" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="27" xChannelSelector="R" yChannelSelector="G" result="wavy"/>
+      <feGaussianBlur in="wavy" stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!--
+    A small soft circle touches the Hero boundary. Wide green and orange
+    rings grow outward from it. White divider-rings remain on top so adjacent
+    colours never blend into grey, even at this blur strength.
+  -->
+  <g mask="url(#fade)" fill="none" stroke-linecap="round">
+    <circle cx="1300" cy="40" r="46" fill="#008f80" fill-opacity=".28" stroke="none" filter="url(#soft-waves)"/>
+
+    <circle cx="1300" cy="40" r="195" stroke="#ff5b00" stroke-opacity=".26" stroke-width="126" filter="url(#soft-waves)"/>
+    <circle cx="1300" cy="40" r="380" stroke="#008f80" stroke-opacity=".27" stroke-width="142" filter="url(#soft-waves)"/>
+    <circle cx="1300" cy="40" r="570" stroke="#ff5b00" stroke-opacity=".25" stroke-width="146" filter="url(#soft-waves)"/>
+    <circle cx="1300" cy="40" r="760" stroke="#008f80" stroke-opacity=".27" stroke-width="150" filter="url(#soft-waves)"/>
+    <circle cx="1300" cy="40" r="950" stroke="#ff5b00" stroke-opacity=".23" stroke-width="150" filter="url(#soft-waves)"/>
+
+    <!-- Narrow white lanes are intentionally stronger than the blurred
+         colour edges. They preserve clean colour separation. -->
+    <circle cx="1300" cy="40" r="284" stroke="#fff" stroke-opacity=".98" stroke-width="52" filter="url(#soft-divider)"/>
+    <circle cx="1300" cy="40" r="474" stroke="#fff" stroke-opacity=".98" stroke-width="48" filter="url(#soft-divider)"/>
+    <circle cx="1300" cy="40" r="665" stroke="#fff" stroke-opacity=".98" stroke-width="46" filter="url(#soft-divider)"/>
+    <circle cx="1300" cy="40" r="855" stroke="#fff" stroke-opacity=".98" stroke-width="44" filter="url(#soft-divider)"/>
+  </g>
+</svg>
