@@ -389,26 +389,31 @@ import { BOOKS_URL, PUBLISH_URL, SITE_NAME } from "../consts";
 				</ul>
 			</div>
 
-			<div class="legal-block">
+			<div class="legal-block" id="scribe">
 				<h3>6. Scribe Answers</h3>
 				<p>
 					Scribe, on the website and in the Scribe mobile app, answers questions about books and
-					literature with an external artificial-intelligence model.
+					literature with an artificial-intelligence model run by an outside provider.
 				</p>
 				<ul class="bullets">
 					<li>
 						to produce an answer, your question and the earlier messages of the conversation are sent
-						to the model provider (Qwen, Alibaba Cloud Model Studio), which processes them on our
-						behalf;
+						to the provider of the AI model, which processes them on our behalf;
 					</li>
-					<li>words from a question may be sent to a web search service (Brave Search) to look up facts;</li>
-					<li>your conversations are kept in your ReaderPub account so that you can return to them;</li>
+					<li>words from your question are sent to a web search service to look up facts for the answer;</li>
 					<li>
-						if you report an answer, the question, the answer, the conversation and your email address
-						are sent to the ReaderPub team by email so that we can review the report.
+						if you are signed in, your conversations are kept in your ReaderPub account until you delete
+						them; without signing in, a conversation is not kept and is gone when you start a new chat or
+						close the app or the page;
+					</li>
+					<li>
+						if you report an answer, the question and the answer are sent to the ReaderPub team by email
+						so that we can review the report, together with the conversation if you are signed in and
+						your email address if you are signed in or give one.
 					</li>
 				</ul>
-				<p>Scribe explains this and asks for your agreement before your first question.</p>
+				<p>By sending a question to Scribe, you agree to this processing.</p>
+				<p>Please do not include personal or sensitive information in your questions.</p>
 				<p>Answers are generated automatically and can be inaccurate, so please check important facts.</p>
 			</div>
 
