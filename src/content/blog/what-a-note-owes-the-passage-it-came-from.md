@@ -32,7 +32,7 @@ That path has several parts. Which publication did the excerpt come from? Which 
 
 In the earlier reading problem, a comment needed to remain connected to the passage that began a conversation. That connection helped a writer and reader understand what they were discussing. The question here is related but different. A note may not be a message to anyone. It may be something the reader wants to use weeks later in a class, a manuscript, a report, or a private line of thought.
 
-The note’s future matters. If it is copied into a project, it <span>shouldn't</span> become a source-free assertion just because the project has moved away from the original book. If the reader changes the wording, the source still needs to be distinguishable from the reader’s own interpretation. If an idea becomes an argument, the evidence beneath it should remain visible.
+The note’s future matters. If it is copied into a project, it shouldn't become a source-free assertion just because the project has moved away from the original book. If the reader changes the wording, the source still needs to be distinguishable from the reader’s own interpretation. If an idea becomes an argument, the evidence beneath it should remain visible.
 
 I began to think of a useful note as having an obligation in both directions. It should help the reader carry an idea forward, and it should allow the reader to go back. The note should not be a dead end. Nor should returning to the source require remembering a title from a long list and searching through a book for a phrase that may have changed between editions.
 
@@ -42,9 +42,9 @@ This does not make every note perfectly portable. Editions and formats differ, a
 
 Context does not mean attaching an entire book to every note. It means retaining the information that helps the reader interpret and verify the excerpt. Sometimes the words around the passage are enough. Sometimes the reader needs the chapter, edition, date, or a reminder of the question they were following.
 
-The right amount depends on the task. A personal reading note may need only a route back to the page and a short explanation of why it mattered. A research note may need more precise source information. A passage saved for a manuscript may need to remain distinct from the writer’s response to it. These cases share a principle but <span>don't</span> require one universal template.
+The right amount depends on the task. A personal reading note may need only a route back to the page and a short explanation of why it mattered. A research note may need more precise source information. A passage saved for a manuscript may need to remain distinct from the writer’s response to it. These cases share a principle but don't require one universal template.
 
-That is why I did not want to treat every saved fragment as a highlight that could be exported into any context unchanged. Moving a note can change how <span>it's</span> read. In a personal notebook, a shorthand phrase may make perfect sense. In a public essay, the same phrase could look like a claim about the source. If the source relationship travels with the note, the reader is more likely to understand what the note can support.
+That is why I did not want to treat every saved fragment as a highlight that could be exported into any context unchanged. Moving a note can change how it's read. In a personal notebook, a shorthand phrase may make perfect sense. In a public essay, the same phrase could look like a claim about the source. If the source relationship travels with the note, the reader is more likely to understand what the note can support.
 
 Traceability guards against false confidence. A precise quotation can feel authoritative without context. A visible path back lets the reader check whether it supports the point they want to make and lets someone else inspect the reasoning.
 
